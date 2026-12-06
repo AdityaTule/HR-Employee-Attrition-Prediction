@@ -1,0 +1,10 @@
+Rows: 1200; training: 960; test: 240; attrition rate: 22.7%
+Best C: {'logisticregression__C': 0.1}; CV AUC: 0.813; test AUC: 0.806
+              precision    recall  f1-score   support
+
+           0       0.82      0.97      0.89       186
+           1       0.71      0.28      0.40        54
+
+    accuracy                           0.81       240
+   macro avg       0.77      0.62      0.64       240
+weighted avg       0.80      0.81      0.78       240
